@@ -1,3 +1,5 @@
+
+![1000052007](https://github.com/user-attachments/assets/9c9ebd10-05c8-417e-ad45-c89b612f5594)
 CREATE TABLE employees (
     id INT AUTO_INCREMENT PRIMARY KEY,
     first_name VARCHAR(50) NOT NULL,
