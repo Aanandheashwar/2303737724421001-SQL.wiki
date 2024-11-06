@@ -8,8 +8,8 @@ WHERE salary > ALL (
     FROM employees 
     WHERE department_id = (SELECT department_id FROM departments WHERE department_name = 'Sales')
 );
+![1000052034](https://github.com/user-attachments/assets/76211f2c-7707-4c14-8802-0074ecc22d44)
 
-![Uploading 1000052034.jpg…]()
 
 
 # Any
@@ -21,6 +21,7 @@ WHERE salary > ANY (
     WHERE department_id = (SELECT department_id FROM departments WHERE department_name = 'HR')
 );
 
+![1000052036](https://github.com/user-attachments/assets/59a432ae-60b6-438d-b4a0-d8f0ceff4f55)
 
 
 
