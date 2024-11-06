@@ -1,3 +1,5 @@
+
+![1000052038](https://github.com/user-attachments/assets/f3a51e0b-9a6b-4af2-a6c4-7fb680cff52a)
 # All
 SELECT first_name, last_name 
 FROM employees 
